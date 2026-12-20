@@ -1,0 +1,4 @@
+611a9f5e28011c8d096c474e4f80ef36c38bbe3abdd6c9a4d187d3e88bc4f78c  clevr_cogen_a_train/README.md
+79699aadbbba70487e8888d4e043832e53be4f8e05ba98ae24591c9f02913f94  clevr_cogen_a_train/data/train-00006-of-00027.parquet
+f48d404176673c031ad4ec19842472563d74117282bbe3424ec74cc1de4723d4  clevr_cogen_a_train/data/train-00007-of-00027.parquet
+8fb5a00b43b7fc0c7e1cd41ee2ca43c16ca5d18d145435f807934df1fb0fd922  clevr_cogen_a_train/data/train-00008-of-00027.parquet

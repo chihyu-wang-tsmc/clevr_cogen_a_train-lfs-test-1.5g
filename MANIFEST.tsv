@@ -1,0 +1,5 @@
+path	bytes	sha256	verified_by	hf_url
+clevr_cogen_a_train/README.md	364	611a9f5e28011c8d096c474e4f80ef36c38bbe3abdd6c9a4d187d3e88bc4f78c	git-sha1=HF	https://huggingface.co/datasets/leonardPKU/clevr_cogen_a_train/resolve/d5a8da66aa97c9c19ebe4075b7c7f777fef850a6/README.md
+clevr_cogen_a_train/data/train-00006-of-00027.parquet	490443093	79699aadbbba70487e8888d4e043832e53be4f8e05ba98ae24591c9f02913f94	sha256=HF	https://huggingface.co/datasets/leonardPKU/clevr_cogen_a_train/resolve/d5a8da66aa97c9c19ebe4075b7c7f777fef850a6/data/train-00006-of-00027.parquet
+clevr_cogen_a_train/data/train-00007-of-00027.parquet	490175766	f48d404176673c031ad4ec19842472563d74117282bbe3424ec74cc1de4723d4	sha256=HF	https://huggingface.co/datasets/leonardPKU/clevr_cogen_a_train/resolve/d5a8da66aa97c9c19ebe4075b7c7f777fef850a6/data/train-00007-of-00027.parquet
+clevr_cogen_a_train/data/train-00008-of-00027.parquet	490982605	8fb5a00b43b7fc0c7e1cd41ee2ca43c16ca5d18d145435f807934df1fb0fd922	sha256=HF	https://huggingface.co/datasets/leonardPKU/clevr_cogen_a_train/resolve/d5a8da66aa97c9c19ebe4075b7c7f777fef850a6/data/train-00008-of-00027.parquet
